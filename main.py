@@ -81,7 +81,7 @@ def steam(base, cx, cy, height, phase):
         x = cx + math.sin(t * math.pi * 2.2 + phase) * 26 * (0.4 + t)
         y = cy - height * t
         pts.append((x, y))
-    for wdt, alpha in ((30, 46), (18, 70), (9, 96)):
+    for wdt, alpha in ((30, 60), (18, 88), (9, 118)):
         d.line([(sc(x), sc(y)) for x, y in pts], fill=(235, 246, 255, alpha),
                width=sc(wdt), joint="curve")
     layer = layer.filter(ImageFilter.GaussianBlur(sc(6)))
